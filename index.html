@@ -6,10 +6,24 @@
     <link rel="stylesheet" href="src/output.css">
     <title>Document</title>
 </head>
-<body>
-    <div class="flex flex-col items-center justify-center h-screen">
-        <h1 class="text-4xl font-bold mb-4">Olá, Mundo!</h1>
-        <p class="text-lg text-gray-600">Este é um exemplo de página usando Tailwind CSS.</p>
-    </div>
+<body class="flex flex-col">
+    <header class= "flex p-3 justify-between border-b-2 border-b-blue-600">
+        <img src="" alt="logotipo"/>
+        <h1 class="text-4xl text-blue-600 hover:text-blue-800">Meu Site</h1>
+        <nav class="hidden md:flex gap-3 *:list-none">
+            <li class="hover:animate-bounce"><a href ="">Home</a></li>
+            <li class="hover:animate-ping"><a href ="">Sobre</a></li>
+            <li class="hover:animate-pulse"><a href ="">Contato</a></li>
+        </nav>
+    </header>
+    <div class="flex flex-col items-center justify-center gap-10 p-10 md:flex-row" >
+        
+    <div class="size-32 rounded-full bg-amber-900"></div>
+    <div class="size-32 rounded-full bg-amber-900"></div>
+    <div class="size-32 rounded-full bg-amber-900"></div>
+
+    </div> 
+    
 </body>
 </html>
+
